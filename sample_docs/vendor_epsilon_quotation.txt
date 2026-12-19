@@ -1,0 +1,59 @@
+From: sales@epsilonpack.com
+To: procurement@buyer.com
+Date: Thu, 18 Dec 2026 14:22:00 +0530
+Subject: Re: RFx Sourcing Quotation - Corrugated Cartons
+
+Dear Procurement Team,
+
+Thank you for inviting Vendor Epsilon to participate in this RFx.
+We are pleased to offer our commercial quotation for 27 items.
+Commercial Terms:
+- Currency: INR
+- Payment Terms: Net 60 days
+- Delivery Lead Time: 21 days
+- Freight: Freight extra at actuals (approx 5%)
+- Taxes: 18% GST Extra
+- Discounts: None
+- Quotation Validity: 30 days
+
+Please note: Due to current production capacity, we are UNABLE to quote for PKG-028, PKG-029, and PKG-030.
+
+Item-wise Quotation Details:
+--------------------------------------------------------------------------------
+Item ID  | Description            | Quantity | Quoted Unit Price | Unit
+--------------------------------------------------------------------------------
+PKG-001  | Corrugated carton 1    | 7500     | INR 29.00         | per box
+PKG-002  | Corrugated carton 2    | 10000    | INR 32.50         | per box
+PKG-003  | Corrugated carton 3    | 12500    | INR 36.00         | per box
+PKG-004  | Corrugated carton 4    | 5000     | INR 43.50         | per box
+PKG-005  | Corrugated carton 5    | 7500     | INR 47.00         | per box
+PKG-006  | Corrugated carton 6    | 10000    | INR 50.50         | per box
+PKG-007  | Corrugated carton 7    | 12500    | INR 58.00         | per box
+PKG-008  | Corrugated carton 8    | 5000     | INR 37.00         | per box
+PKG-009  | Corrugated carton 9    | 7500     | INR 40.50         | per box
+PKG-010  | Corrugated carton 10   | 10000    | INR 48.00         | per box
+PKG-011  | Corrugated carton 11   | 12500    | INR 51.50         | per box
+PKG-012  | Corrugated carton 12   | 5000     | INR 55.00         | per box
+PKG-013  | Corrugated carton 13   | 7500     | INR 62.50         | per box
+PKG-014  | Corrugated carton 14   | 10000    | INR 66.00         | per box
+PKG-015  | Corrugated carton 15   | 12500    | INR 45.00         | per box
+PKG-016  | Corrugated carton 16   | 5000     | INR 52.50         | per box
+PKG-017  | Corrugated carton 17   | 7500     | INR 56.00         | per box
+PKG-018  | Corrugated carton 18   | 10000    | INR 59.50         | per box
+PKG-019  | Corrugated carton 19   | 12500    | INR 67.00         | per box
+PKG-020  | Corrugated carton 20   | 5000     | INR 70.50         | per box
+PKG-021  | Corrugated carton 21   | 7500     | INR 74.00         | per box
+PKG-022  | Corrugated carton 22   | 10000    | INR 57.00         | per box
+PKG-023  | Corrugated carton 23   | 12500    | INR 60.50         | per box
+PKG-024  | Corrugated carton 24   | 5000     | INR 64.00         | per box
+PKG-025  | Corrugated carton 25   | 7500     | INR 71.50         | per box
+PKG-026  | Corrugated carton 26   | 10000    | INR 75.00         | per box
+PKG-027  | Corrugated carton 27   | 12500    | INR 78.50         | per box
+--------------------------------------------------------------------------------
+
+Items PKG-028, PKG-029, PKG-030: NO QUOTE / OUT OF CAPACITY.
+
+Best regards,
+Rajesh Kumar
+Senior Commercial Manager
+Vendor Epsilon Packaging
