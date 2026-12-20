@@ -1,4 +1,4 @@
-# QuoteIQ — 10-hour Aerchain assignment MVP
+# QuoteIQ — MVP of QuoteIQ for Aerchain
 
 A Streamlit prototype for corrugated-packaging RFx creation, multi-format vendor quotation extraction, normalization, comparison, and natural-language analysis.
 
