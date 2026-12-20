@@ -1,6 +1,8 @@
 # QuoteIQ — MVP of QuoteIQ for Aerchain
 
-A Streamlit prototype for corrugated-packaging RFx creation, multi-format vendor quotation extraction, normalization, comparison, and natural-language analysis.
+A Streamlit prototype for corrugated-packaging RFx creation, multi-format vendor quotation extraction, normalization, comparison, and natural-language analysis. [Watch the Demo Video](https://www.loom.com/share/2d14f85862a44b23a65d61221b3b19f4)
+
+[![Watch Demo Video](https://github.com/user-attachments/assets/f96e2b2d-2083-4f48-849c-d93bdbe0fe3b)](https://www.loom.com/share/2d14f85862a44b23a65d61221b3b19f4)
 
 ## 1. Setup (Mac)
 
